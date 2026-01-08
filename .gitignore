@@ -1,0 +1,22 @@
+# Docker volumes (data is stored in Docker volumes, not tracked)
+# No local data folders to ignore
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp

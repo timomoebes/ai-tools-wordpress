@@ -1,0 +1,1499 @@
+[
+  {
+    "id": 1,
+    "name": "Midjourney",
+    "category": "Image Generation",
+    "description": "Midjourney is a generative AI program that creates stunning images from natural language descriptions. Known for its artistic and high-quality outputs, Midjourney operates primarily through Discord, allowing users to generate and refine images using text prompts. It utilizes sophisticated diffusion models to interpret complex prompts and generate detailed, high-resolution images up to 4K quality. The platform offers a vibrant community where users can share creations, participate in challenges, and exchange ideas.",
+    "website": "https://www.midjourney.com/",
+    "company": "Midjourney, Inc.",
+    "launched": "2022",
+    "pricing": {
+      "basic": {
+        "price": "$10/month",
+        "features": ["~200 image generations per month", "Standard generation speed", "Access to community features", "Standard queue priority"]
+      },
+      "standard": {
+        "price": "$30/month",
+        "features": ["~900 image generations per month", "Faster generation speed", "Relax mode for slower generation", "Priority queue access"]
+      },
+      "pro": {
+        "price": "$60/month",
+        "features": ["Unlimited image generations", "Fastest generation speed", "Stealth mode for private creations", "Priority queue access", "Commercial usage rights"]
+      },
+      "mega": {
+        "price": "$120/month",
+        "features": ["Unlimited image generations", "Fastest generation speed", "Stealth mode", "Priority queue", "Commercial usage", "GPU time for custom training"]
+      }
+    },
+    "features": [
+      "Advanced image generation using diffusion models",
+      "Discord-based interface for community engagement",
+      "Vary (Region) tool for selective image editing",
+      "Multiple model versions (V6, V7, Niji for anime styles)",
+      "Creative controls (aspect ratio, style references, parameters)",
+      "In-app editing tools (cropping, panning, region-specific variations)",
+      "High-resolution outputs up to 4K",
+      "Rapid image generation (under 60 seconds)",
+      "Cross-platform integration (Photoshop, Figma, Blender)",
+      "Custom style training capabilities",
+      "Multi-language prompt support"
+    ],
+    "use_cases": [
+      "Digital art creation",
+      "Concept art for games and films",
+      "Marketing visuals",
+      "Social media content",
+      "Illustration and design",
+      "Creative exploration"
+    ],
+    "platforms": ["Discord", "Web", "API"],
+    "api_available": true,
+    "integrations": ["Photoshop", "Figma", "Blender", "Various design tools"]
+  },
+  {
+    "id": 2,
+    "name": "Suno",
+    "category": "Music Generation",
+    "description": "Suno is an AI music creation platform that generates original songs from text prompts, producing full tracks with lyrics, vocals, and instrumentation. The platform makes music creation accessible to users of all levels, generating complete songs in seconds. Suno produces commercial-quality pop songs combining vocals and instrumentation, with support for over 50 languages. The platform has entered into agreements with major record labels like Warner Music to ensure legally compliant AI music generation.",
+    "website": "https://suno.com/",
+    "company": "Suno AI",
+    "launched": "2023",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["50 daily credits", "Up to 10 songs per day", "Personal and non-commercial use", "Standard generation queue"]
+      },
+      "pro": {
+        "price": "$8/month (billed yearly) or $10/month (monthly)",
+        "features": ["2,500 monthly credits (~500 songs)", "General commercial terms", "Priority generation queue", "Up to 10 simultaneous jobs", "Extended song length"]
+      },
+      "premier": {
+        "price": "$24/month (billed yearly) or $30/month (monthly)",
+        "features": ["10,000 monthly credits (~2,000 songs)", "General commercial terms", "Priority generation queue", "Up to 10 simultaneous jobs", "Extended song length", "Ideal for businesses"]
+      }
+    },
+    "features": [
+      "Text-to-music generation with complete songs",
+      "Multi-language support (50+ languages)",
+      "Vocal and instrumental track creation",
+      "Advanced customization (genre, tempo, mood, instruments, vocal style)",
+      "Microsoft Copilot integration",
+      "Web and mobile access (iOS, Android)",
+      "Embedded inaudible watermark for AI content identification",
+      "Commercial licensing available",
+      "Fast generation (full songs in seconds)",
+      "Multiple AI model versions",
+      "Song structure control (verses, choruses, bridges)",
+      "Style and genre customization"
+    ],
+    "use_cases": [
+      "Music production",
+      "Content creation for videos",
+      "Podcast intros/outros",
+      "Background music",
+      "Songwriting assistance",
+      "Commercial music projects"
+    ],
+    "platforms": ["Web", "iOS", "Android", "Microsoft Copilot"],
+    "api_available": false,
+    "integrations": ["Microsoft Copilot"]
+  },
+  {
+    "id": 3,
+    "name": "ChatGPT",
+    "category": "Text Generation",
+    "description": "ChatGPT is an advanced AI language model developed by OpenAI, capable of generating human-like text based on user prompts. It's built on the GPT (Generative Pre-trained Transformer) architecture and is widely used for conversations, content creation, coding assistance, and information queries. ChatGPT maintains context over extended conversations and can handle complex reasoning tasks, making it valuable for various professional and personal applications.",
+    "website": "https://chat.openai.com/",
+    "company": "OpenAI",
+    "launched": "November 2022",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Access to GPT-3.5", "Standard response speed", "Limited usage during peak times", "Basic features"]
+      },
+      "plus": {
+        "price": "$20/month",
+        "features": ["Access to GPT-4", "Faster response times", "General access even during peak times", "Priority access to new features", "Advanced data analysis", "Image generation with DALL·E", "Web browsing capabilities"]
+      },
+      "team": {
+        "price": "$25/user/month (billed annually) or $30/user/month (billed monthly)",
+        "features": ["Everything in Plus", "Team workspace", "Admin console", "Advanced usage analytics", "Priority support"]
+      },
+      "enterprise": {
+        "price": "Custom pricing",
+        "features": ["Everything in Team", "Unlimited usage", "Custom security and compliance", "Dedicated support", "Custom deployment options"]
+      }
+    },
+    "features": [
+      "Natural language understanding and generation",
+      "Contextual conversation capabilities",
+      "Multi-modal capabilities (text, images, code)",
+      "Code generation and debugging",
+      "Content creation (articles, essays, stories)",
+      "Language translation",
+      "Plugin ecosystem",
+      "Custom GPTs creation",
+      "File upload and analysis",
+      "Web browsing (Plus plan)",
+      "Image generation integration",
+      "API access for developers",
+      "Voice conversations (mobile)",
+      "Vision capabilities (image understanding)"
+    ],
+    "use_cases": [
+      "Content writing and editing",
+      "Code assistance and debugging",
+      "Customer support automation",
+      "Educational tutoring",
+      "Research and analysis",
+      "Creative writing",
+      "Translation services",
+      "Data analysis"
+    ],
+    "platforms": ["Web", "iOS", "Android", "API"],
+    "api_available": true,
+    "integrations": ["Microsoft Office", "Slack", "Zapier", "Various plugins and extensions"]
+  },
+  {
+    "id": 4,
+    "name": "Claude",
+    "category": "Text Generation",
+    "description": "Claude is an AI assistant developed by Anthropic, designed for safe and helpful conversational tasks. Known for its long context window (up to 200K tokens), ethical AI approach, and constitutional AI training methodology. Claude excels at document analysis, code assistance, and creative writing while maintaining safety and helpfulness principles.",
+    "website": "https://www.anthropic.com/claude",
+    "company": "Anthropic",
+    "launched": "March 2023",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Access to Claude 3 Sonnet", "Standard usage limits", "Basic features"]
+      },
+      "pro": {
+        "price": "$20/month",
+        "features": ["Access to Claude 3 Opus (most capable)", "5x more usage than free", "Priority access during peak times", "Early access to new features"]
+      },
+      "team": {
+        "price": "$30/user/month",
+        "features": ["Everything in Pro", "Team workspace", "Admin console", "Usage analytics", "Priority support"]
+      }
+    },
+    "features": [
+      "Long context window (up to 200K tokens)",
+      "Safe AI practices (Constitutional AI)",
+      "Document analysis and summarization",
+      "Code assistance and generation",
+      "Creative writing",
+      "Multi-modal capabilities (text, images)",
+      "File upload support",
+      "API access",
+      "Web search capabilities",
+      "Citation and source tracking",
+      "Multi-language support"
+    ],
+    "use_cases": [
+      "Document analysis and summarization",
+      "Code review and assistance",
+      "Research and analysis",
+      "Content creation",
+      "Customer support",
+      "Legal document review",
+      "Academic research assistance"
+    ],
+    "platforms": ["Web", "iOS", "Android", "API"],
+    "api_available": true,
+    "integrations": ["Slack", "Notion", "Various productivity tools"]
+  },
+  {
+    "id": 5,
+    "name": "DALL·E",
+    "category": "Image Generation",
+    "description": "DALL·E is an AI system by OpenAI that creates images from textual descriptions. The latest version, DALL·E 3, is known for its ability to understand complex prompts and generate detailed, creative images with improved safety features. It integrates seamlessly with ChatGPT and produces high-quality images suitable for various applications.",
+    "website": "https://openai.com/dall-e",
+    "company": "OpenAI",
+    "launched": "January 2021 (DALL·E), July 2022 (DALL·E 2), October 2023 (DALL·E 3)",
+    "pricing": {
+      "credits": {
+        "price": "$15 for 115 credits",
+        "features": ["1 credit per image generation", "Credits do not expire", "Additional credits can be purchased"]
+      },
+      "chatgpt_plus": {
+        "price": "Included with ChatGPT Plus ($20/month)",
+        "features": ["Unlimited DALL·E 3 image generation", "Integrated with ChatGPT", "No separate credit system"]
+      }
+    },
+    "features": [
+      "Text-to-image generation",
+      "Image editing and inpainting",
+      "Style variations",
+      "High resolution outputs (1024x1024, 1792x1024, 1024x1792)",
+      "API access",
+      "ChatGPT integration",
+      "Safety features (content filtering)",
+      "Prompt understanding improvements",
+      "Outpainting capabilities",
+      "Image-to-image editing"
+    ],
+    "use_cases": [
+      "Marketing visuals",
+      "Social media content",
+      "Concept art",
+      "Illustration",
+      "Product visualization",
+      "Creative projects"
+    ],
+    "platforms": ["Web", "ChatGPT", "API"],
+    "api_available": true,
+    "integrations": ["ChatGPT", "Various applications via API"]
+  },
+  {
+    "id": 6,
+    "name": "Stable Diffusion",
+    "category": "Image Generation",
+    "description": "Stable Diffusion is an open-source deep learning model capable of generating detailed images from text prompts. Developed by Stability AI, it can be run locally on consumer hardware and offers extensive customization options. The model is community-driven with numerous fine-tuned versions available for different styles and use cases.",
+    "website": "https://stability.ai/",
+    "company": "Stability AI",
+    "launched": "August 2022",
+    "pricing": {
+      "open_source": {
+        "price": "Free",
+        "features": ["Open-source model", "Can run locally", "Community support", "Customizable"]
+      },
+      "api": {
+        "price": "Pay-per-use",
+        "features": ["Cloud-based API", "Various pricing tiers", "Commercial usage available"]
+      }
+    },
+    "features": [
+      "Open-source and freely available",
+      "Local deployment (runs on consumer GPUs)",
+      "Custom models and fine-tuning",
+      "Image-to-image transformation",
+      "Inpainting and outpainting",
+      "Text-to-image generation",
+      "High-quality outputs",
+      "Community-driven development",
+      "Multiple model versions (SDXL, SD 1.5, etc.)",
+      "ControlNet for precise control",
+      "LoRA support for style training"
+    ],
+    "use_cases": [
+      "Art generation",
+      "Concept art",
+      "Prototyping",
+      "Educational purposes",
+      "Commercial applications",
+      "Research and development"
+    ],
+    "platforms": ["Local deployment", "Web", "API", "Various interfaces"],
+    "api_available": true,
+    "integrations": ["Automatic1111", "ComfyUI", "Various third-party tools"]
+  },
+  {
+    "id": 7,
+    "name": "Runway ML",
+    "category": "Video Generation",
+    "description": "Runway ML is a creative suite for video editing and effects powered by machine learning. It offers text-to-video generation, inpainting, motion tracking, and advanced video editing capabilities. The platform brings AI tools to designers, artists, and creators without requiring coding experience.",
+    "website": "https://runwayml.com/",
+    "company": "Runway",
+    "launched": "2018",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Limited access to features", "Watermarked exports", "Standard resolution"]
+      },
+      "standard": {
+        "price": "$12/month",
+        "features": ["125 credits per month", "Full HD exports", "No watermarks", "Priority support"]
+      },
+      "pro": {
+        "price": "$28/month",
+        "features": ["625 credits per month", "4K exports", "No watermarks", "Priority support", "Advanced features"]
+      },
+      "unlimited": {
+        "price": "$76/month",
+        "features": ["Unlimited credits", "4K exports", "No watermarks", "Priority support", "All advanced features"]
+      }
+    },
+    "features": [
+      "Text-to-video generation",
+      "Image-to-video conversion",
+      "Video inpainting",
+      "Motion tracking",
+      "Green screen removal (without green screen)",
+      "Frame interpolation",
+      "Real-time video editing",
+      "AI-powered effects",
+      "Style transfer",
+      "Object removal",
+      "Background replacement",
+      "Slow motion generation",
+      "Collaboration tools"
+    ],
+    "use_cases": [
+      "Video editing",
+      "Content creation",
+      "Marketing videos",
+      "Social media content",
+      "Film and TV production",
+      "Creative projects"
+    ],
+    "platforms": ["Web", "API"],
+    "api_available": true,
+    "integrations": ["Adobe Premiere", "Final Cut Pro", "Various design tools"]
+  },
+  {
+    "id": 8,
+    "name": "ElevenLabs",
+    "category": "Voice Generation",
+    "description": "ElevenLabs is a leader in voice generation and audio realism, used in education, film, and podcasts. The platform offers hyper-realistic voices with multilingual support and emotion synthesis. It's known for high-quality voice cloning and text-to-speech capabilities.",
+    "website": "https://elevenlabs.io/",
+    "company": "ElevenLabs",
+    "launched": "2022",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["10,000 characters per month", "3 custom voices", "Standard quality"]
+      },
+      "starter": {
+        "price": "$5/month",
+        "features": ["30,000 characters per month", "10 custom voices", "Standard quality", "Commercial usage"]
+      },
+      "creator": {
+        "price": "$22/month",
+        "features": ["100,000 characters per month", "30 custom voices", "Professional quality", "Commercial usage", "API access"]
+      },
+      "pro": {
+        "price": "$99/month",
+        "features": ["500,000 characters per month", "160 custom voices", "Highest quality", "Commercial usage", "API access", "Priority support"]
+      },
+      "enterprise": {
+        "price": "Custom pricing",
+        "features": ["Unlimited characters", "Unlimited voices", "Custom solutions", "Dedicated support"]
+      }
+    },
+    "features": [
+      "Voice cloning",
+      "Text-to-speech",
+      "Multilingual support (29+ languages)",
+      "Emotion control",
+      "Voice library",
+      "Voice design (create custom voices)",
+      "Voice conversion",
+      "Dubbing",
+      "API access",
+      "High-quality audio output",
+      "Real-time voice synthesis",
+      "Long-form content support"
+    ],
+    "use_cases": [
+      "Podcast production",
+      "Audiobook narration",
+      "Video voiceovers",
+      "Accessibility (text-to-speech)",
+      "Content localization",
+      "Character voices for games",
+      "Educational content"
+    ],
+    "platforms": ["Web", "API", "Mobile apps"],
+    "api_available": true,
+    "integrations": ["Various content creation tools", "Video editing software"]
+  },
+  {
+    "id": 9,
+    "name": "Adobe Firefly",
+    "category": "Image Generation",
+    "description": "Adobe Firefly is Adobe's AI-powered creative tool for generating images and designs from text prompts. Integrated into Adobe Creative Cloud, it offers stock-friendly, commercially safe outputs trained on Adobe Stock images and public domain content. Firefly is designed to be ethical and commercially viable for professional use.",
+    "website": "https://www.adobe.com/sensei/generative-ai/firefly.html",
+    "company": "Adobe Inc.",
+    "launched": "March 2023",
+    "pricing": {
+      "creative_cloud": {
+        "price": "Included with Creative Cloud subscriptions",
+        "features": ["Access to Firefly features", "Commercial usage rights", "Integration with Adobe apps"]
+      },
+      "standalone": {
+        "price": "Free tier available",
+        "features": ["Limited generations", "Watermarked outputs"]
+      }
+    },
+    "features": [
+      "Text-to-image generation",
+      "Text effects",
+      "Vector generation",
+      "Commercial use rights",
+      "Adobe Creative Cloud integration",
+      "Generative fill",
+      "Generative recolor",
+      "3D to image",
+      "Style matching",
+      "Content credentials (transparency)"
+    ],
+    "use_cases": [
+      "Professional design work",
+      "Marketing materials",
+      "Social media content",
+      "Illustration",
+      "Concept art",
+      "Commercial projects"
+    ],
+    "platforms": ["Web", "Adobe Creative Cloud apps"],
+    "api_available": true,
+    "integrations": ["Photoshop", "Illustrator", "Express", "All Adobe Creative Cloud apps"]
+  },
+  {
+    "id": 10,
+    "name": "Pika Labs",
+    "category": "Video Generation",
+    "description": "Pika Labs is an AI platform specializing in animated clips and seamless transitions, ideal for visual storytelling and creative short-form content generation. The platform offers text-to-video and image-to-video capabilities with high-quality outputs.",
+    "website": "https://pika.art/",
+    "company": "Pika Labs",
+    "launched": "2023",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Limited generations", "Standard quality", "Watermarked outputs"]
+      },
+      "pro": {
+        "price": "Subscription-based",
+        "features": ["More generations", "Higher quality", "No watermarks", "Priority processing"]
+      }
+    },
+    "features": [
+      "Text-to-video generation",
+      "Image-to-video conversion",
+      "Video editing",
+      "Style transfer",
+      "Animation generation",
+      "Seamless transitions",
+      "High-quality outputs",
+      "Multiple aspect ratios"
+    ],
+    "use_cases": [
+      "Social media content",
+      "Marketing videos",
+      "Creative projects",
+      "Short-form video content",
+      "Animation"
+    ],
+    "platforms": ["Web", "Discord"],
+    "api_available": false,
+    "integrations": []
+  },
+  {
+    "id": 11,
+    "name": "Canva Magic Studio",
+    "category": "Design",
+    "description": "Canva Magic Studio is Canva's AI suite providing design assistance and content generation features. It includes image generation, background videos, templates, and text tools, making professional design accessible to everyone.",
+    "website": "https://www.canva.com/magic-studio/",
+    "company": "Canva",
+    "launched": "2023",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Limited Magic features", "Basic templates", "Watermarked exports"]
+      },
+      "pro": {
+        "price": "$12.99/month (individual) or $119.99/year",
+        "features": ["Full Magic Studio access", "Unlimited generations", "No watermarks", "Premium templates", "Brand kit"]
+      },
+      "team": {
+        "price": "$14.99/user/month",
+        "features": ["Everything in Pro", "Team collaboration", "Brand controls", "Advanced analytics"]
+      }
+    },
+    "features": [
+      "AI image generation",
+      "Magic design (auto-design from prompts)",
+      "Background removal",
+      "Text effects",
+      "Video generation",
+      "Magic expand",
+      "Magic eraser",
+      "Magic animate",
+      "Magic write (AI writing)",
+      "Magic switch (translate and adapt designs)",
+      "Magic media (AI-generated media library)"
+    ],
+    "use_cases": [
+      "Social media graphics",
+      "Marketing materials",
+      "Presentations",
+      "Posters and flyers",
+      "Video content",
+      "Brand assets"
+    ],
+    "platforms": ["Web", "iOS", "Android"],
+    "api_available": true,
+    "integrations": ["Various social media platforms", "Cloud storage services"]
+  },
+  {
+    "id": 12,
+    "name": "Descript",
+    "category": "Video/Audio Editing",
+    "description": "Descript is an AI-powered audio and video editor that works through text. Ideal for podcasts, interviews, and lectures with features like transcription and voice cloning. The platform makes editing as easy as editing a document.",
+    "website": "https://www.descript.com/",
+    "company": "Descript Inc.",
+    "launched": "2017",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["1 hour of transcription per month", "Basic editing", "Watermarked exports"]
+      },
+      "creator": {
+        "price": "$12/month",
+        "features": ["10 hours of transcription per month", "Full editing features", "No watermarks", "Overdub (voice cloning)"]
+      },
+      "pro": {
+        "price": "$24/month",
+        "features": ["30 hours of transcription per month", "Everything in Creator", "Priority support", "Advanced features"]
+      },
+      "business": {
+        "price": "$40/user/month",
+        "features": ["Unlimited transcription", "Team collaboration", "Advanced security", "Priority support"]
+      }
+    },
+    "features": [
+      "Text-based editing (edit by editing text)",
+      "Transcription (automatic speech-to-text)",
+      "Voice cloning (Overdub)",
+      "Screen recording",
+      "Multitrack editing",
+      "Remote recording",
+      "Filler word removal",
+      "Studio sound enhancement",
+      "Video editing",
+      "Collaboration tools",
+      "Publishing tools"
+    ],
+    "use_cases": [
+      "Podcast production",
+      "Video editing",
+      "Interview transcription",
+      "Content creation",
+      "Screen recording and editing",
+      "Remote collaboration"
+    ],
+    "platforms": ["Web", "macOS", "Windows"],
+    "api_available": false,
+    "integrations": ["Zoom", "Various podcast platforms"]
+  },
+  {
+    "id": 13,
+    "name": "Leonardo AI",
+    "category": "Image Generation",
+    "description": "Leonardo AI is a creative platform for generating art and illustrations using advanced AI techniques. It offers various models and styles for different creative needs, with features like 3D texture generation and model training capabilities.",
+    "website": "https://leonardo.ai/",
+    "company": "Leonardo AI",
+    "launched": "2023",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["150 images per day", "Standard quality", "Community access"]
+      },
+      "apprentice": {
+        "price": "$10/month",
+        "features": ["8,500 images per month", "Higher quality", "Priority generation", "Commercial license"]
+      },
+      "artisan": {
+        "price": "$24/month",
+        "features": ["25,000 images per month", "Highest quality", "Priority generation", "Commercial license", "API access"]
+      },
+      "maestro": {
+        "price": "$48/month",
+        "features": ["60,000 images per month", "Highest quality", "Fastest generation", "Commercial license", "API access", "Premium support"]
+      }
+    },
+    "features": [
+      "Image generation",
+      "3D texture generation",
+      "AI canvas (inpainting/outpainting)",
+      "Model training (custom models)",
+      "Style library",
+      "Image-to-image",
+      "Upscaling",
+      "Background removal",
+      "Motion generation",
+      "API access"
+    ],
+    "use_cases": [
+      "Game asset creation",
+      "Concept art",
+      "Marketing visuals",
+      "3D texture generation",
+      "Illustration",
+      "Creative projects"
+    ],
+    "platforms": ["Web", "API"],
+    "api_available": true,
+    "integrations": ["Various game engines", "Design tools"]
+  },
+  {
+    "id": 14,
+    "name": "Sora",
+    "category": "Video Generation",
+    "description": "Sora is OpenAI's text-to-video AI model that can generate realistic and imaginative video scenes from text instructions. Known for high-quality, coherent video generation with realistic physics and multiple characters. Currently in research preview.",
+    "website": "https://openai.com/sora",
+    "company": "OpenAI",
+    "launched": "February 2024 (announced)",
+    "pricing": {
+      "preview": {
+        "price": "Currently in research preview",
+        "features": ["Limited access", "Research purposes", "Not yet publicly available"]
+      }
+    },
+    "features": [
+      "Text-to-video generation",
+      "Long-form videos (up to 60 seconds)",
+      "Complex scenes with multiple characters",
+      "Realistic physics simulation",
+      "Multiple characters and interactions",
+      "High-quality outputs",
+      "Style consistency",
+      "Camera motion control"
+    ],
+    "use_cases": [
+      "Video content creation",
+      "Marketing videos",
+      "Creative projects",
+      "Prototyping",
+      "Research and development"
+    ],
+    "platforms": ["Research preview"],
+    "api_available": false,
+    "integrations": []
+  },
+  {
+    "id": 15,
+    "name": "Perplexity AI",
+    "category": "Search/Research",
+    "description": "Perplexity AI is an AI-powered search engine that provides detailed, cited answers to user queries. It combines search capabilities with AI reasoning for comprehensive responses, making it ideal for research and information gathering.",
+    "website": "https://www.perplexity.ai/",
+    "company": "Perplexity AI",
+    "launched": "2022",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["5 Pro searches per day", "Standard model", "Basic features"]
+      },
+      "pro": {
+        "price": "$20/month",
+        "features": ["Unlimited Pro searches", "Access to GPT-4, Claude, and other models", "File uploads", "API access", "Early access to new features"]
+      }
+    },
+    "features": [
+      "AI-powered search with citations",
+      "Source citations",
+      "Real-time information",
+      "Research mode (deep research)",
+      "Code generation",
+      "File upload and analysis",
+      "Multiple AI models (GPT-4, Claude, etc.)",
+      "Conversation threads",
+      "Image generation",
+      "API access"
+    ],
+    "use_cases": [
+      "Research",
+      "Information gathering",
+      "Academic work",
+      "Content creation",
+      "Code assistance",
+      "Quick answers with sources"
+    ],
+    "platforms": ["Web", "iOS", "Android", "API"],
+    "api_available": true,
+    "integrations": ["Various research tools"]
+  },
+  {
+    "id": 16,
+    "name": "Jasper",
+    "category": "Content Writing",
+    "description": "Jasper is an AI writing assistant designed for marketing teams and content creators. It generates blogs, ads, social media content, and more in seconds. The platform offers SEO optimization, brand voice customization, and templates for various content types.",
+    "website": "https://www.jasper.ai/",
+    "company": "Jasper AI Inc.",
+    "launched": "2021",
+    "pricing": {
+      "creator": {
+        "price": "$39/month",
+        "features": ["50,000 words per month", "1 user", "50+ templates", "Browser extension", "SEO mode"]
+      },
+      "teams": {
+        "price": "$125/month",
+        "features": ["3 users", "150,000 words per month", "Everything in Creator", "Team collaboration", "Brand voice", "Analytics"]
+      },
+      "business": {
+        "price": "Custom pricing",
+        "features": ["Custom word limits", "Unlimited users", "Everything in Teams", "Custom templates", "API access", "Dedicated support"]
+      }
+    },
+    "features": [
+      "Content generation",
+      "SEO optimization",
+      "Brand voice customization",
+      "50+ templates",
+      "Multi-language support (30+ languages)",
+      "Plagiarism checker",
+      "Grammar checker",
+      "Browser extension",
+      "Surfer SEO integration",
+      "Team collaboration",
+      "Analytics and insights"
+    ],
+    "use_cases": [
+      "Blog writing",
+      "Social media content",
+      "Marketing copy",
+      "Email campaigns",
+      "Product descriptions",
+      "SEO content"
+    ],
+    "platforms": ["Web", "Browser extension"],
+    "api_available": true,
+    "integrations": ["Surfer SEO", "Grammarly", "Various CMS platforms"]
+  },
+  {
+    "id": 17,
+    "name": "Copy.ai",
+    "category": "Content Writing",
+    "description": "Copy.ai is an AI-powered platform for generating high-quality marketing and product copy. It offers templates for various use cases including ads, emails, and blog posts, with workflow automation and team collaboration features.",
+    "website": "https://www.copy.ai/",
+    "company": "Copy.ai",
+    "launched": "2020",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["2,000 words per month", "90+ copywriting templates", "Basic features"]
+      },
+      "pro": {
+        "price": "$36/month or $432/year",
+        "features": ["Unlimited words", "500+ workflows", "90+ templates", "Priority support", "Infobase", "Multi-language"]
+      },
+      "team": {
+        "price": "$186/month",
+        "features": ["5 users", "Everything in Pro", "Team collaboration", "Brand voice", "Analytics"]
+      },
+      "enterprise": {
+        "price": "Custom pricing",
+        "features": ["Unlimited users", "Custom solutions", "API access", "Dedicated support"]
+      }
+    },
+    "features": [
+      "Copy generation",
+      "Marketing templates (90+)",
+      "Workflows (500+)",
+      "Infobase (knowledge base)",
+      "Multi-language support",
+      "Blog post wizard",
+      "Email campaigns",
+      "Social media content",
+      "Product descriptions",
+      "Team collaboration",
+      "Brand voice"
+    ],
+    "use_cases": [
+      "Marketing copy",
+      "Email campaigns",
+      "Social media posts",
+      "Product descriptions",
+      "Blog content",
+      "Ad copy"
+    ],
+    "platforms": ["Web", "Browser extension"],
+    "api_available": true,
+    "integrations": ["Various marketing tools"]
+  },
+  {
+    "id": 18,
+    "name": "HeyGen",
+    "category": "Video Generation",
+    "description": "HeyGen is an AI-powered tool for creating videos with human-like avatars. It offers video translation, voice cloning, and avatar customization for presentations and marketing. The platform supports 140+ languages and creates professional videos without cameras or actors.",
+    "website": "https://heygen.com/",
+    "company": "HeyGen",
+    "launched": "2020",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["1 credit per month", "Watermarked videos", "Basic features"]
+      },
+      "starter": {
+        "price": "$24/month",
+        "features": ["15 credits per month", "No watermarks", "140+ languages", "Voice cloning"]
+      },
+      "business": {
+        "price": "$89/month",
+        "features": ["90 credits per month", "Everything in Starter", "Custom avatars", "API access", "Priority support"]
+      },
+      "enterprise": {
+        "price": "Custom pricing",
+        "features": ["Unlimited credits", "Everything in Business", "Dedicated support", "Custom solutions"]
+      }
+    },
+    "features": [
+      "AI avatars (140+ avatars)",
+      "Video translation (140+ languages)",
+      "Voice cloning",
+      "Talking photos",
+      "Custom avatars",
+      "Scene templates",
+      "API access",
+      "Lip-sync technology",
+      "Multi-language support",
+      "Video customization"
+    ],
+    "use_cases": [
+      "Training videos",
+      "Marketing videos",
+      "Multilingual content",
+      "Personalized videos",
+      "E-learning",
+      "Product demonstrations"
+    ],
+    "platforms": ["Web", "API"],
+    "api_available": true,
+    "integrations": ["Various video platforms"]
+  },
+  {
+    "id": 19,
+    "name": "Udio",
+    "category": "Music Generation",
+    "description": "Udio is a generative AI model that produces music based on text prompts. It creates complete songs with vocals and instrumentation in various genres, offering extended song lengths and high-quality outputs.",
+    "website": "https://www.udio.com/",
+    "company": "Udio",
+    "launched": "2024",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Limited generations", "Standard quality", "Personal use"]
+      },
+      "premium": {
+        "price": "Subscription-based",
+        "features": ["More generations", "Higher quality", "Extended songs", "Commercial use"]
+      }
+    },
+    "features": [
+      "Text-to-music generation",
+      "Extended songs (longer than typical AI music)",
+      "Multiple genres",
+      "Vocals generation",
+      "Instrumental tracks",
+      "High-quality audio",
+      "Style customization",
+      "Song structure control"
+    ],
+    "use_cases": [
+      "Music production",
+      "Content creation",
+      "Background music",
+      "Songwriting",
+      "Commercial projects"
+    ],
+    "platforms": ["Web"],
+    "api_available": false,
+    "integrations": []
+  },
+  {
+    "id": 20,
+    "name": "Luma AI",
+    "category": "3D Generation",
+    "description": "Luma AI is an AI platform for creating realistic 3D models from images. It specializes in photorealistic 3D scene reconstruction and visualization using NeRF (Neural Radiance Fields) technology, enabling VR/AR applications.",
+    "website": "https://lumalabs.ai/",
+    "company": "Luma AI",
+    "launched": "2021",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Limited captures", "Standard quality", "Basic features"]
+      },
+      "pro": {
+        "price": "Subscription-based",
+        "features": ["More captures", "Higher quality", "Advanced features", "Commercial use"]
+      }
+    },
+    "features": [
+      "3D model generation from images",
+      "NeRF technology",
+      "Scene reconstruction",
+      "Photorealistic outputs",
+      "VR/AR support",
+      "Interactive 3D viewing",
+      "Export to various formats",
+      "Mobile capture (iOS)"
+    ],
+    "use_cases": [
+      "3D asset creation",
+      "Virtual tours",
+      "Product visualization",
+      "Architecture visualization",
+      "VR/AR content",
+      "E-commerce"
+    ],
+    "platforms": ["Web", "iOS"],
+    "api_available": false,
+    "integrations": []
+  },
+  {
+    "id": 21,
+    "name": "Grammarly",
+    "category": "Writing Assistant",
+    "description": "Grammarly is an AI writing assistant that helps correct grammar, spelling, style, and clarity. It integrates with browsers, apps, and documents for real-time suggestions, making it essential for professional writing.",
+    "website": "https://www.grammarly.com/",
+    "company": "Grammarly Inc.",
+    "launched": "2009",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Basic grammar and spelling checks", "Limited suggestions"]
+      },
+      "premium": {
+        "price": "$12/month or $144/year",
+        "features": ["Advanced grammar checks", "Style suggestions", "Tone detection", "Clarity improvements", "Plagiarism checker"]
+      },
+      "business": {
+        "price": "$15/user/month",
+        "features": ["Everything in Premium", "Team management", "Analytics", "Snippets", "Brand tones"]
+      }
+    },
+    "features": [
+      "Grammar and spelling checking",
+      "Style suggestions",
+      "Tone detection",
+      "Plagiarism checker",
+      "Writing insights",
+      "Browser extension",
+      "Desktop app",
+      "Mobile keyboard",
+      "Word integration",
+      "Google Docs integration",
+      "Real-time suggestions"
+    ],
+    "use_cases": [
+      "Professional writing",
+      "Academic writing",
+      "Email communication",
+      "Content creation",
+      "Business communications"
+    ],
+    "platforms": ["Web", "Browser extension", "Desktop", "Mobile", "Microsoft Word", "Google Docs"],
+    "api_available": true,
+    "integrations": ["Microsoft Word", "Google Docs", "Gmail", "Slack", "Various platforms"]
+  },
+  {
+    "id": 22,
+    "name": "Notion AI",
+    "category": "Productivity",
+    "description": "Notion AI is an AI-powered tool integrated into Notion for organizing, summarizing, and writing faster. It helps with content creation, brainstorming, and task management, making Notion a more powerful productivity tool.",
+    "website": "https://www.notion.so/product/ai",
+    "company": "Notion Labs",
+    "launched": "2023",
+    "pricing": {
+      "plus": {
+        "price": "$8/user/month (billed annually) or $10/month (monthly)",
+        "features": ["Unlimited AI responses", "Everything in Free plan", "Unlimited file uploads", "Version history"]
+      },
+      "business": {
+        "price": "$15/user/month (billed annually)",
+        "features": ["Everything in Plus", "Advanced permissions", "Analytics", "Admin tools"]
+      },
+      "enterprise": {
+        "price": "Custom pricing",
+        "features": ["Everything in Business", "SSO", "Advanced security", "Dedicated support"]
+      }
+    },
+    "features": [
+      "Content generation",
+      "Summarization",
+      "Translation",
+      "Brainstorming",
+      "Task automation",
+      "Writing assistance",
+      "Meeting notes generation",
+      "Action item extraction",
+      "Document Q&A",
+      "Integration with Notion workspace"
+    ],
+    "use_cases": [
+      "Note-taking",
+      "Documentation",
+      "Project management",
+      "Content creation",
+      "Knowledge management",
+      "Team collaboration"
+    ],
+    "platforms": ["Web", "Desktop", "Mobile"],
+    "api_available": true,
+    "integrations": ["Notion workspace", "Various productivity tools"]
+  },
+  {
+    "id": 23,
+    "name": "Otter.ai",
+    "category": "Transcription",
+    "description": "Otter.ai is an AI tool for transcribing and summarizing conversations, meetings, and lectures. It provides real-time transcription with speaker identification, making it ideal for meeting notes and accessibility.",
+    "website": "https://otter.ai/",
+    "company": "Otter.ai",
+    "launched": "2016",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["300 minutes per month", "30 minutes per conversation", "Basic transcription"]
+      },
+      "pro": {
+        "price": "$10/user/month or $100/year",
+        "features": ["1,200 minutes per month", "90 minutes per conversation", "Advanced search", "Export options", "Team features"]
+      },
+      "business": {
+        "price": "$20/user/month",
+        "features": ["6,000 minutes per user per month", "Unlimited conversation length", "Everything in Pro", "Admin features", "Priority support"]
+      }
+    },
+    "features": [
+      "Real-time transcription",
+      "Meeting summaries",
+      "Speaker identification",
+      "Search transcripts",
+      "Integration with Zoom/Teams/Google Meet",
+      "Action items extraction",
+      "Keyword extraction",
+      "Export options",
+      "Mobile app",
+      "Team collaboration"
+    ],
+    "use_cases": [
+      "Meeting notes",
+      "Interview transcription",
+      "Lecture notes",
+      "Accessibility",
+      "Content creation",
+      "Research"
+    ],
+    "platforms": ["Web", "iOS", "Android", "Browser extension"],
+    "api_available": true,
+    "integrations": ["Zoom", "Microsoft Teams", "Google Meet", "Calendar apps"]
+  },
+  {
+    "id": 24,
+    "name": "Fireflies.ai",
+    "category": "Meeting Assistant",
+    "description": "Fireflies.ai is an AI assistant for transcribing and summarizing meetings. It integrates with video conferencing tools and provides actionable insights from conversations, making it valuable for sales and team collaboration.",
+    "website": "https://fireflies.ai/",
+    "company": "Fireflies.ai",
+    "launched": "2019",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["800 minutes of storage", "Basic transcription", "Limited AI features"]
+      },
+      "pro": {
+        "price": "$10/user/month",
+        "features": ["8,000 minutes of storage", "Advanced AI features", "CRM integration", "Analytics", "Team collaboration"]
+      },
+      "business": {
+        "price": "$19/user/month",
+        "features": ["Unlimited storage", "Everything in Pro", "Custom vocabulary", "Priority support", "API access"]
+      },
+      "enterprise": {
+        "price": "Custom pricing",
+        "features": ["Everything in Business", "SSO", "Advanced security", "Dedicated support"]
+      }
+    },
+    "features": [
+      "Meeting transcription",
+      "AI summaries",
+      "Action items extraction",
+      "Search conversations",
+      "CRM integration (Salesforce, HubSpot, etc.)",
+      "Analytics and insights",
+      "Keyword tracking",
+      "Team collaboration",
+      "API access",
+      "Integration with video platforms"
+    ],
+    "use_cases": [
+      "Sales call analysis",
+      "Team meetings",
+      "Interview transcription",
+      "Training sessions",
+      "Customer support",
+      "Research"
+    ],
+    "platforms": ["Web", "Browser extension", "Mobile"],
+    "api_available": true,
+    "integrations": ["Zoom", "Google Meet", "Microsoft Teams", "Salesforce", "HubSpot", "Slack"]
+  },
+  {
+    "id": 25,
+    "name": "Krea AI",
+    "category": "Image Enhancement",
+    "description": "Krea AI is an AI upscaler for enhancing image resolution and quality. It uses advanced algorithms to upscale images while maintaining detail and clarity, with real-time generation capabilities.",
+    "website": "https://krea.ai/",
+    "company": "Krea AI",
+    "launched": "2023",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Limited generations", "Standard quality", "Basic features"]
+      },
+      "premium": {
+        "price": "Subscription-based",
+        "features": ["More generations", "Higher quality", "Advanced features", "API access"]
+      }
+    },
+    "features": [
+      "Image upscaling",
+      "Real-time generation",
+      "Pattern generation",
+      "Image enhancement",
+      "API access",
+      "High-quality outputs",
+      "Detail preservation"
+    ],
+    "use_cases": [
+      "Image enhancement",
+      "Upscaling low-res images",
+      "Print quality improvement",
+      "Digital art enhancement",
+      "Photo restoration"
+    ],
+    "platforms": ["Web", "API"],
+    "api_available": true,
+    "integrations": []
+  },
+  {
+    "id": 26,
+    "name": "Magnific",
+    "category": "Image Enhancement",
+    "description": "Magnific is an AI tool for upscaling and enhancing images with advanced detail generation. It specializes in adding realistic details to low-resolution images while preserving style and artistic intent.",
+    "website": "https://magnific.ai/",
+    "company": "Magnific",
+    "launched": "2023",
+    "pricing": {
+      "pay_per_use": {
+        "price": "Starting at $0.10 per image",
+        "features": ["Pay-as-you-go", "High-quality upscaling", "Detail enhancement"]
+      },
+      "subscription": {
+        "price": "Subscription plans available",
+        "features": ["Bulk processing", "Priority processing", "API access"]
+      }
+    },
+    "features": [
+      "Image upscaling",
+      "Detail enhancement",
+      "Style preservation",
+      "High resolution outputs",
+      "Batch processing",
+      "API access",
+      "Realistic detail generation"
+    ],
+    "use_cases": [
+      "Image upscaling",
+      "Detail enhancement",
+      "Print quality improvement",
+      "Digital art enhancement",
+      "Photo restoration"
+    ],
+    "platforms": ["Web", "API"],
+    "api_available": true,
+    "integrations": []
+  },
+  {
+    "id": 27,
+    "name": "Synthesia",
+    "category": "Video Generation",
+    "description": "Synthesia is a platform for creating videos using AI-generated avatars and voices. Ideal for training videos, presentations, and multilingual content. The platform supports 140+ languages and requires no video editing skills.",
+    "website": "https://www.synthesia.io/",
+    "company": "Synthesia",
+    "launched": "2017",
+    "pricing": {
+      "personal": {
+        "price": "$22/month (billed annually) or $30/month (monthly)",
+        "features": ["10 video credits per month", "140+ AI avatars", "120+ languages", "Standard support"]
+      },
+      "corporate": {
+        "price": "Custom pricing",
+        "features": ["Custom video credits", "Custom avatars", "Everything in Personal", "Priority support", "Dedicated account manager"]
+      }
+    },
+    "features": [
+      "AI avatars (140+ avatars)",
+      "140+ languages support",
+      "Voice cloning",
+      "Video templates",
+      "Custom avatars",
+      "Screen recording",
+      "API access",
+      "Lip-sync technology",
+      "Multi-language dubbing",
+      "No video editing required"
+    ],
+    "use_cases": [
+      "Training videos",
+      "Marketing videos",
+      "Multilingual content",
+      "E-learning",
+      "Product demonstrations",
+      "Corporate communications"
+    ],
+    "platforms": ["Web", "API"],
+    "api_available": true,
+    "integrations": ["Various LMS platforms", "Video hosting services"]
+  },
+  {
+    "id": 28,
+    "name": "Fliki",
+    "category": "Video Creation",
+    "description": "Fliki is a tool for creating videos from text, complete with AI-generated voiceovers. It converts blog posts, scripts, and articles into engaging video content with stock media and subtitles.",
+    "website": "https://fliki.ai/",
+    "company": "Fliki",
+    "launched": "2022",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["5 minutes of video per month", "Watermarked videos", "Basic features"]
+      },
+      "standard": {
+        "price": "$21/month",
+        "features": ["180 minutes of video per month", "No watermarks", "HD quality", "Full features"]
+      },
+      "premium": {
+        "price": "$66/month",
+        "features": ["600 minutes of video per month", "Everything in Standard", "4K quality", "Priority support"]
+      }
+    },
+    "features": [
+      "Text-to-video",
+      "AI voiceovers (900+ voices)",
+      "Stock media library",
+      "Subtitle generation",
+      "Multi-language support (75+ languages)",
+      "Blog to video",
+      "Script to video",
+      "Custom branding",
+      "HD and 4K exports"
+    ],
+    "use_cases": [
+      "Social media videos",
+      "Marketing content",
+      "Educational videos",
+      "Blog video conversion",
+      "Product demos",
+      "Explainer videos"
+    ],
+    "platforms": ["Web"],
+    "api_available": false,
+    "integrations": []
+  },
+  {
+    "id": 29,
+    "name": "AIVA",
+    "category": "Music Generation",
+    "description": "AIVA is an AI composer that creates music for films, games, and commercials. It generates original compositions in various styles and moods, with commercial licensing available for professional use.",
+    "website": "https://www.aiva.ai/",
+    "company": "AIVA Technologies",
+    "launched": "2016",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["3 downloads per month", "Standard quality", "Personal use only"]
+      },
+      "standard": {
+        "price": "€11/month",
+        "features": ["Unlimited downloads", "High quality", "Commercial license", "Royalty-free"]
+      },
+      "pro": {
+        "price": "€33/month",
+        "features": ["Everything in Standard", "Priority generation", "Advanced customization", "API access"]
+      }
+    },
+    "features": [
+      "Music composition",
+      "Multiple genres",
+      "Mood-based generation",
+      "Commercial licensing",
+      "API access",
+      "Style customization",
+      "Tempo control",
+      "Instrument selection",
+      "High-quality audio output"
+    ],
+    "use_cases": [
+      "Film scoring",
+      "Game soundtracks",
+      "Commercial music",
+      "Background music",
+      "Content creation",
+      "Podcast music"
+    ],
+    "platforms": ["Web", "API"],
+    "api_available": true,
+    "integrations": ["Various content creation platforms"]
+  },
+  {
+    "id": 30,
+    "name": "Recraft",
+    "category": "Design",
+    "description": "Recraft is an AI tool for creating vector images, icons, and illustrations. It generates scalable graphics suitable for professional design work with style consistency and commercial use rights.",
+    "website": "https://recraft.ai/",
+    "company": "Recraft",
+    "launched": "2023",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Limited generations", "Standard quality", "Basic features"]
+      },
+      "pro": {
+        "price": "$20/month",
+        "features": ["More generations", "Higher quality", "Vector generation", "Commercial use", "API access"]
+      }
+    },
+    "features": [
+      "Vector generation",
+      "Icon creation",
+      "Illustration styles",
+      "Commercial use",
+      "Style consistency",
+      "Scalable graphics",
+      "Multiple formats",
+      "API access"
+    ],
+    "use_cases": [
+      "Icon design",
+      "Illustration",
+      "Logo design",
+      "Vector graphics",
+      "UI/UX design",
+      "Brand assets"
+    ],
+    "platforms": ["Web", "API"],
+    "api_available": true,
+    "integrations": []
+  },
+  {
+    "id": 31,
+    "name": "DeepL",
+    "category": "Translation",
+    "description": "DeepL is an AI-powered translation tool known for its accuracy and nuance. It provides translations that capture context and natural language better than traditional tools, supporting 31+ languages with document translation capabilities.",
+    "website": "https://www.deepl.com/translator",
+    "company": "DeepL GmbH",
+    "launched": "2017",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["5,000 characters per month", "Basic translation", "Limited features"]
+      },
+      "pro": {
+        "price": "€6.99/month (annual) or €8.99/month (monthly)",
+        "features": ["Unlimited characters", "Document translation", "API access", "Priority support", "No data logging"]
+      },
+      "ultimate": {
+        "price": "€44.99/month",
+        "features": ["Everything in Pro", "Team management", "Advanced security", "Custom solutions"]
+      }
+    },
+    "features": [
+      "High-quality translation",
+      "31+ languages",
+      "Document translation (PDF, Word, PowerPoint)",
+      "Context awareness",
+      "Formal/informal tone",
+      "API access",
+      "Glossary support",
+      "CAT tool integration",
+      "No data logging (Pro plan)"
+    ],
+    "use_cases": [
+      "Professional translation",
+      "Document translation",
+      "Website localization",
+      "Academic translation",
+      "Business communications",
+      "Content localization"
+    ],
+    "platforms": ["Web", "Desktop", "Mobile", "API"],
+    "api_available": true,
+    "integrations": ["CAT tools", "Various translation platforms"]
+  },
+  {
+    "id": 32,
+    "name": "Haiper",
+    "category": "Video Generation",
+    "description": "Haiper is an AI platform offering tools for video creation and editing. It generates videos from text prompts with realistic motion and scenes, offering high-quality outputs for creative projects.",
+    "website": "https://haiper.ai/",
+    "company": "Haiper",
+    "launched": "2024",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Limited generations", "Standard quality", "Basic features"]
+      },
+      "premium": {
+        "price": "Subscription-based",
+        "features": ["More generations", "Higher quality", "Advanced features", "Priority processing"]
+      }
+    },
+    "features": [
+      "Text-to-video",
+      "Image-to-video",
+      "Video editing",
+      "Style transfer",
+      "High-quality outputs",
+      "Realistic motion",
+      "Multiple aspect ratios"
+    ],
+    "use_cases": [
+      "Social media content",
+      "Marketing videos",
+      "Creative projects",
+      "Short-form video",
+      "Animation"
+    ],
+    "platforms": ["Web"],
+    "api_available": false,
+    "integrations": []
+  },
+  {
+    "id": 33,
+    "name": "Microsoft Copilot",
+    "category": "Productivity",
+    "description": "Microsoft Copilot is Microsoft's AI assistant integrated across Office 365, Windows, and Edge browser. It helps with writing, coding, data analysis, and productivity tasks, powered by GPT-4 and other advanced models.",
+    "website": "https://copilot.microsoft.com/",
+    "company": "Microsoft",
+    "launched": "2023",
+    "pricing": {
+      "free": {
+        "price": "Free",
+        "features": ["Basic features", "Limited usage", "Web access"]
+      },
+      "pro": {
+        "price": "$20/month",
+        "features": ["Everything in Free", "Priority access", "Advanced features", "Office 365 integration", "Windows integration"]
+      },
+      "enterprise": {
+        "price": "$30/user/month",
+        "features": ["Everything in Pro", "Advanced security", "Admin controls", "Dedicated support"]
+      }
+    },
+    "features": [
+      "Office integration (Word, Excel, PowerPoint, Outlook)",
+      "Code generation",
+      "Web search",
+      "Image generation (DALL·E 3)",
+      "Multi-modal capabilities",
+      "Windows integration",
+      "Edge browser integration",
+      "Data analysis",
+      "Email assistance",
+      "Document creation",
+      "Meeting summaries"
+    ],
+    "use_cases": [
+      "Office productivity",
+      "Content creation",
+      "Data analysis",
+      "Email management",
+      "Coding assistance",
+      "Research"
+    ],
+    "platforms": ["Web", "Windows", "Office 365", "Edge browser", "Mobile"],
+    "api_available": true,
+    "integrations": ["Microsoft Office", "Windows", "Edge", "Various Microsoft services"]
+  }
+]
